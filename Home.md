@@ -2,28 +2,33 @@
 We developed the transcription factor (TF)-target gene database and the Systems Genetics Network Analysis (SYGNAL) pipeline to decipher transcriptional regulatory networks from multi-omic and clinical patient data. SYGNAL is widely applicable for integrating genomic and transcriptomic measurements from other human cohorts and also mouse studies.
 
 # Outline
-## 1. Installation
-    ### * Dependencies
-        #### - Python
-        #### - R
-        #### - Stand alone programs
-    ### * Installing SYGNAL
-## 2. Preparing for SYGNAL run
-    ### * Overview of SYGNAL method
-    ### * Running cMonkey
-    ### * Overlaying SYGNAL on alternative clustering methods 
-## 3. Running SYGNAL
-    ### * Directory structure for running SYGNAL
-    ### * Command line parameters
-    ### * Input files
-        #### - sygnal_config.json
-        #### - cMonkey output database
-        #### - User supplied cMonkey expression matrix
-        #### - Complete user supplied expression matrix
-        #### - Gene ID thesaurus
-        #### - TF-target gene regulatory interactions
-        #### - TF family information
-        #### - miRNA-target gene regulatory interactions
-        #### - Promoter and 3' UTR sequences for organism of study
-        #### - Background sequence information for motif callers
-    ### * Typical run of SYGNAL
+1. Installation
+    * Dependencies
+        - Python
+        - R
+        - Stand alone programs
+    * Installing SYGNAL
+2. Preparing for SYGNAL run
+    * Overview of SYGNAL method
+    * Running cMonkey
+    * Overlaying SYGNAL on alternative clustering methods
+3. Running SYGNAL
+    * Directory structure for running SYGNAL
+    * Command line parameters
+    * Input files
+        - sygnal_config.json
+        - cMonkey output database
+        - User supplied cMonkey expression matrix
+        - Complete user supplied expression matrix
+        - Gene ID thesaurus
+        - TF-target gene regulatory interactions
+        - TF family information
+        - miRNA-target gene regulatory interactions
+        - Promoter and 3' UTR sequences for organism of study
+        - Background sequence information for motif callers
+    * Typical run of SYGNAL
+    * Typical output from running SYGNAL
+4. Results from SYGNAL
+    * `output` directory
+    * postProcessed_<yourRun>.csv
+5. Troubleshooting
