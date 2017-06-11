@@ -136,3 +136,4 @@ weight = 1.0
 ```
 
 ### Overlaying SYGNAL on alternative clustering methods
+It is possible to modify SYGNAL to sit on top of other clustering methods. The focus of such efforts should be to modify the [cMonkeyWrapper.py](https://github.com/cplaisier/sygnal/blob/master/cMonkeyWrapper.py) such that it pulls the information from the new source of cluster information.
