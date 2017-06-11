@@ -1,5 +1,3 @@
-# Installation of SYGNAL
-
 ### cMonkey<sub>2</sub>
 SYGNAL is designed to be used a follow up to a cMonkey<sub>2</sub> analysis for discovery of co-regulated biclusters (https://github.com/baliga-lab/cmonkey2). More information about cMonkey<sub>2</sub> can be found in the publication (https://www.ncbi.nlm.nih.gov/pubmed/25873626) and through the cMonkey<sub>2</sub> Wiki (https://github.com/baliga-lab/cmonkey2/wiki).
 
