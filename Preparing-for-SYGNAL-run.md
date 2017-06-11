@@ -1,5 +1,3 @@
-# Preparing for SYGNAL run
-
 ### Overview of SYGNAL method
 The SYGNAL pipeline is designed to be cloned into a completed cMonkey<sub>2</sub> run directory. It will then run the SYGNAL pipeline using the cMonkey<sub>2</sub> result database and put all the results into an output directory. SYGNAL performs all the post-hoc analysis of the cMonkey<sub>2</sub> biclusters that is required for subsequent regulatory network construction.
 
