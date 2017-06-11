@@ -1,7 +1,9 @@
 # Installation of SYGNAL
-### cMonkey<sub>2</sub>
 
-### Dependencies
+### cMonkey<sub>2</sub>
+SYGNAL is designed to be used a follow up to a cMonkey<sub>2</sub> analysis for discovery of co-regulated biclusters (https://github.com/baliga-lab/cmonkey2). More information about cMonkey<sub>2</sub> can be found in the publication (https://www.ncbi.nlm.nih.gov/pubmed/25873626) and through the cMonkey<sub>2</sub> Wiki (https://github.com/baliga-lab/cmonkey2/wiki).
+
+### SYGNAL dependencies
 #### Python
 SYGNAL uses the multiprocessing capability of Python to speed up all the different computations required, and as such makes use of the `multiprocessing` module which is available in Python 2.7 and greater (https://www.python.org/downloads/). Thus SYGNAL requires installation of Python 2.7 or a greater from version 2 series, although at this time we have not tested SYGNAL works with Python version 3.
 
