@@ -2,7 +2,7 @@
 We developed the transcription factor (TF)-target gene database and the Systems Genetics Network Analysis (SYGNAL) pipeline to decipher transcriptional regulatory networks from multi-omic and clinical patient data. SYGNAL is widely applicable for integrating genomic and transcriptomic measurements from other human cohorts and also mouse studies.
 
 # Outline
-1. Installation
+1. [Installation](https://github.com/cplaisier/sygnal/wiki/Installation)
     * Dependencies
         - Python
         - R
