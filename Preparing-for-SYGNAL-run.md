@@ -84,6 +84,55 @@ Currently the SYGNAL pipeline requires some code manipulation to turn each of th
 |  +-- (clone of https://github.com/cplaisier/sygnal.git)
 ```
 
-### Running cMonkey2
+### Running cMonkey<sub>2</sub>
+The training configuration for cMonkey2 should include co-expression, GeneMania gene-gene interaction network (http://genemania.org/data/current/), and enrichment of either TF or miRNA target genes using the set-enrichment module (Reiss et al., 2015). cMonkey2 should be run three times. The first run used the TF-target gene interaction database as input to the set-enrichment module to discover TF mediated regulation. The second and third runs used PITA (Kertesz et al., 2007) and TargetScan (Friedman et al., 2009) as input to the set-enrichment module to discover miRNA mediated regulation.
+
+#### start_cMonkey.sh
+```
+../cmonkey2/bin/cmonkey2.sh --organism hsa --pipeline ../../pipeline.json --config ../../config_pita.ini --rsat_organism Homo_sapiens --rsat_dir ../../commonFiles/data/Homo_sapiens --string ../../commonFiles/data/STRING/string_conv.tsv --synonym_file ../../commonFiles/synonymsThesaurus.csv --verbose --case_sensitive --numclusters 534 ../../exprs/mesothelioma_norm_cv_z.tsv
+```
+
+#### pipeline.json
+```
+{
+    "row-scoring": {
+        "id": "combiner",
+        "function": { "module": "cmonkey.scoring", "class": "ScoringFunctionCombiner" },
+        "args": {
+            "functions": [
+                { "id": "Rows",
+                  "function": { "module": "cmonkey.microarray", "class": "RowScoringFunction" }
+                },
+                { "id": "Networks",
+                  "function": { "module": "cmonkey.network", "class": "ScoringFunction" }
+                },
+                { "id": "SetEnrichment",
+                  "function": { "module": "cmonkey.set_enrichment", "class": "ScoringFunction" }
+                }
+            ]
+        }
+    },
+    "column-scoring": { "id": "Columns",
+                        "function": { "module": "cmonkey.scoring",
+                                      "class": "ColumnScoringFunction"} }
+}
+```
+
+#### pita_config.json
+```
+[General]
+normalize_ratios = True
+num_iterations = 2000
+
+[SetEnrichment]
+schedule = 1,7
+scaling_rvec=seq(1e-5, 0.5, length=num_iterations/2)
+map_to_ratio_genes = True
+set_types = pita
+
+[SetEnrichment-pita]
+set_file = ../../commonFiles/pita_miRNA_sets_entrez_hsa.json
+weight = 1.0
+```
 
 ### Overlaying SYGNAL on alternative clustering methods
