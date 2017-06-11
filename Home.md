@@ -10,10 +10,10 @@ We developed the transcription factor (TF)-target gene database and the Systems 
     * Installing SYGNAL
 2. Preparing for SYGNAL run
     * Overview of SYGNAL method
+    * Directory structure for running cMonkey<sub>2</sub> and SYGNAL
     * Running cMonkey<sub>2</sub>
     * Overlaying SYGNAL on alternative clustering methods
 3. Running SYGNAL
-    * Directory structure for running SYGNAL
     * Command line parameters
     * Input files
         - sygnal_config.json
