@@ -8,7 +8,7 @@ We developed the transcription factor (TF)-target gene database and the Systems 
         - R
         - Stand alone programs
     * Installing SYGNAL
-2. Preparing for SYGNAL run
+2. [Preparing for SYGNAL run](https://github.com/cplaisier/sygnal/wiki/Preparing-for-SYGNAL-run)
     * Overview of SYGNAL method
     * Directory structure for running cMonkey<sub>2</sub> and SYGNAL
     * Running cMonkey<sub>2</sub>
